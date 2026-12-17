@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 06:44:23",
+  "updated_at": "2026-12-17 13:48:03",
   "twii": {
     "price": "38,267.23",
     "change": "+1400.71",
@@ -18,11 +18,11 @@
   },
   "etf6208": {
     "price": "202.15",
-    "change": "+10.75",
-    "pChange": "+5.62%",
-    "week_pChange": "+5.62%",
-    "prev_close": "191.40",
-    "raw_change": 10.75
+    "change": "+7.90",
+    "pChange": "+4.07%",
+    "week_pChange": "+4.07%",
+    "prev_close": "194.25",
+    "raw_change": 7.899993896484375
   },
   "fitx": {
     "price": "--",
@@ -55,40 +55,40 @@
     "raw_change": 529.7392578125
   },
   "vix": {
-    "price": "23.77",
-    "change": "-1.63",
-    "pChange": "-6.42%",
-    "week_pChange": "-6.42%",
-    "prev_close": "25.40",
-    "raw_change": -1.6299991607666016,
-    "open": "24.42",
-    "high": "25.36",
-    "low": "23.23",
-    "prev": "25.40"
+    "price": "22.16",
+    "change": "-1.61",
+    "pChange": "-6.77%",
+    "week_pChange": "-6.77%",
+    "prev_close": "23.77",
+    "raw_change": -1.6100006103515625,
+    "open": "22.76",
+    "high": "22.76",
+    "low": "21.83",
+    "prev": "23.77"
   },
   "usdtwd": {
-    "price": "33.06",
-    "change": "-0.04",
-    "pChange": "-0.12%",
-    "week_pChange": "-0.12%",
+    "price": "33.10",
+    "change": "+0.00",
+    "pChange": "+0.00%",
+    "week_pChange": "+0.00%",
     "prev_close": "33.10",
-    "raw_change": -0.03890228271484375
+    "raw_change": 9.918212890625e-05
   },
   "brent": {
-    "price": "86.36",
-    "change": "+0.18",
-    "pChange": "+0.21%",
-    "week_pChange": "+0.21%",
+    "price": "87.03",
+    "change": "+0.85",
+    "pChange": "+0.99%",
+    "week_pChange": "+0.99%",
     "prev_close": "86.18",
-    "raw_change": 0.18000030517578125
+    "raw_change": 0.8499984741210938
   },
   "bond": {
-    "price": "4.89",
-    "change": "+0.06",
-    "pChange": "+1.16%",
-    "week_pChange": "+1.16%",
-    "prev_close": "4.84",
-    "raw_change": 0.055999755859375
+    "price": "4.94",
+    "change": "+0.05",
+    "pChange": "+0.98%",
+    "week_pChange": "+0.98%",
+    "prev_close": "4.89",
+    "raw_change": 0.04799985885620117
   },
   "fear": {
     "score": "38"
@@ -163,10 +163,6 @@
     ],
     "etf6208": [
       {
-        "time": "12/10",
-        "price": 205.65
-      },
-      {
         "time": "12/11",
         "price": 193.7
       },
@@ -177,6 +173,10 @@
       {
         "time": "12/15",
         "price": 191.4
+      },
+      {
+        "time": "12/16",
+        "price": 194.25
       },
       {
         "time": "12/17",
@@ -251,10 +251,6 @@
     ],
     "vix": [
       {
-        "time": "12/10",
-        "price": 26.23
-      },
-      {
         "time": "12/11",
         "price": 23.25
       },
@@ -269,6 +265,10 @@
       {
         "time": "12/16",
         "price": 23.77
+      },
+      {
+        "time": "12/17",
+        "price": 22.16
       }
     ],
     "usdtwd": [
@@ -290,7 +290,7 @@
       },
       {
         "time": "12/17",
-        "price": 33.06
+        "price": 33.1
       }
     ],
     "brent": [
@@ -312,14 +312,10 @@
       },
       {
         "time": "12/17",
-        "price": 86.36
+        "price": 87.03
       }
     ],
     "bond": [
-      {
-        "time": "12/10",
-        "price": 4.93
-      },
       {
         "time": "12/11",
         "price": 4.88
@@ -335,6 +331,10 @@
       {
         "time": "12/16",
         "price": 4.89
+      },
+      {
+        "time": "12/17",
+        "price": 4.94
       }
     ],
     "fitx": [
@@ -378,7 +378,7 @@
       },
       {
         "time": "12/17",
-        "price": 33.06
+        "price": 33.1
       }
     ]
   }
